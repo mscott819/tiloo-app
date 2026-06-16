@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TILOO — Admin Portal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 100%; }
+  body {
+    background: #FAFAF8; color: #231F20;
+    font-family: 'Jost', system-ui, sans-serif; -webkit-font-smoothing: antialiased;
+  }
+  #root { height: 100vh; }
+  .adm-scroll::-webkit-scrollbar { width: 9px; height: 9px; }
+  .adm-scroll::-webkit-scrollbar-thumb { background: rgba(35,31,32,0.16); border-radius: 5px; border: 2px solid #FAFAF8; }
+  .adm-scroll::-webkit-scrollbar-track { background: transparent; }
+  .adm-tap { transition: background 120ms ease, border-color 120ms ease, transform 80ms ease; -webkit-tap-highlight-color: transparent; }
+  .adm-row { transition: background 100ms ease; }
+  .adm-row:hover { background: #F5F3EF; }
+  button { font-family: inherit; }
+  input, textarea, select { font-family: inherit; }
+  @keyframes admFade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes admPanel { from { transform: translateX(24px); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+  @keyframes admPop { from { transform: scale(0.97); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+</style>
+
+<template id="__bundler_thumbnail" data-bg-color="#231F20">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#231F20" />
+    <g fill="none" stroke="#C8A96E" stroke-width="22"><circle cx="545" cy="400" r="120" /><circle cx="700" cy="400" r="120" /></g>
+    <rect x="0" y="0" width="1200" height="10" fill="#EF4623" />
+    <text x="620" y="640" text-anchor="middle" fill="#F0EDE6" font-family="Georgia, serif" font-size="60" letter-spacing="14">ADMIN</text>
+  </svg>
+</template>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel" src="system.jsx"></script>
+  <script type="text/babel" src="admin-icons.jsx"></script>
+  <script type="text/babel" src="admin-ui.jsx"></script>
+  <script type="text/babel" src="admin-charts.jsx"></script>
+  <script type="text/babel" src="admin-data.jsx"></script>
+  <script type="text/babel" src="admin-command.jsx"></script>
+  <script type="text/babel" src="admin-members.jsx"></script>
+  <script type="text/babel" src="admin-providers.jsx"></script>
+  <script type="text/babel" src="admin-stars.jsx"></script>
+  <script type="text/babel" src="admin-revenue.jsx"></script>
+  <script type="text/babel" src="admin-bookings.jsx"></script>
+  <script type="text/babel" src="admin-agents.jsx"></script>
+  <script type="text/babel" src="admin-access.jsx"></script>
+  <script type="text/babel" src="admin-settings.jsx"></script>
+  <script type="text/babel" src="admin-reporting.jsx"></script>
+  <script type="text/babel" src="admin-messaging.jsx"></script>
+  <script type="text/babel" src="admin-agentic.jsx"></script>
+  <script type="text/babel" src="admin-app.jsx"></script>
+</body>
+</html>
